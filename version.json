@@ -1,4 +1,4 @@
 {
   "release": {"version": "1.34.26", "date": "2026-12-20", "summary": ""},
-  "beta": {"version": "2.0.0-beta.21", "date": "2026-12-23", "summary": "one dot per sample for a single protein, plum and amber group colours, a new Compute time page, linked charts on Sample quality, and a new method for Peptide usage."}
+  "beta": {"version": "2.0.0-beta.22", "date": "2026-12-23", "summary": "four new tools for single proteins and peptides, more options on every figure, and a complete VCAM1 example."}
 }
