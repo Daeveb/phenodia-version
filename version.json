@@ -1,4 +1,4 @@
 {
   "release": {"version": "1.34.26", "date": "2026-12-20", "summary": ""},
-  "beta": {"version": "2.0.0-beta.18", "date": "2026-12-23", "summary": "PhenoDIA now tells you when a newer version is out."}
+  "beta": {"version": "2.0.0-beta.19", "date": "2026-12-23", "summary": "clearer results table, fixes you can start from the Verdict page, a stricter gene-set test, and corrected copy numbers (they were about 7 times too high)."}
 }
