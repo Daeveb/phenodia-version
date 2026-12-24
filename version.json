@@ -1,4 +1,4 @@
 {
-  "release": {"version": "1.34.26", "date": "2026-12-20", "summary": ""},
+  "release": {"version": "2.0.0", "date": "2026-12-24", "summary": "the library and FASTA check runs by itself, every run health flag is explained, the Protease chooser compares several stretches, and tables have Copy and CSV buttons."},
   "beta": {"version": "2.0.0-beta.28", "date": "2026-12-24", "summary": "a second search of the same runs gets its own DIA-NN log, figures from your own tables, a clearer Marker check, and one click on Run gives one analysis."}
 }
