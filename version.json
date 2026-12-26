@@ -1,4 +1,4 @@
 {
   "release": {"version": "2.0.1", "date": "2026-12-26", "summary": "\"Save this figure\" in Tools > Figures no longer disconnects the app."},
-  "beta": {"version": "2.1.0-beta.2", "date": "2026-12-26", "summary": "the Import page reads precursor files from Spectronaut, PEAKS and MaxQuant; Tools > Figures has a button that fixes overlapping names; and Save this figure no longer disconnects the app."}
+  "beta": {"version": "2.1.0-beta.3", "date": "2026-12-26", "summary": "Tools > Figures can now also run on its own, as PhenoFIG, without the rest of PhenoDIA and without limpa; and imported Spectronaut files keep far more proteins by default."}
 }
