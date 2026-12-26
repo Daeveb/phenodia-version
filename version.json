@@ -1,4 +1,4 @@
 {
   "release": {"version": "2.0.0", "date": "2026-12-24", "summary": "the library and FASTA check runs by itself, every run health flag is explained, the Protease chooser compares several stretches, and tables have Copy and CSV buttons."},
-  "beta": {"version": "2.0.0-beta.28", "date": "2026-12-24", "summary": "a second search of the same runs gets its own DIA-NN log, figures from your own tables, a clearer Marker check, and one click on Run gives one analysis."}
+  "beta": {"version": "2.1.0-beta.1", "date": "2026-12-26", "summary": "noisy samples no longer count for less in the tests, because that made P values too small, so hit lists get shorter; there is a new plasma example, and the Power planner no longer promises more power than a study gets."}
 }
