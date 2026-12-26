@@ -1,4 +1,4 @@
 {
   "release": {"version": "2.0.1", "date": "2026-12-26", "summary": "\"Save this figure\" in Tools > Figures no longer disconnects the app."},
-  "beta": {"version": "2.1.0-beta.3", "date": "2026-12-26", "summary": "Tools > Figures can now also run on its own, as PhenoFIG, without the rest of PhenoDIA and without limpa; and imported Spectronaut files keep far more proteins by default."}
+  "beta": {"version": "2.1.0-beta.4", "date": "2026-12-26", "summary": "heatmaps in Tools > Figures can be split by dragging a line along the tree, and faults found while testing beta.3 on Windows are fixed, such as the app stopping when a table was open in Excel."}
 }
