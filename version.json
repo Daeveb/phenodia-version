@@ -1,4 +1,7 @@
 {
   "release": {"version": "2.1.0", "date": "2026-12-27", "summary": "P values and hits change, because noisy samples no longer count for less in the tests. New: retention time drift, more figures, and files from Spectronaut, PEAKS and MaxQuant."},
-  "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."}
+  "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
+  "phenocore": {
+  "beta": {"version": "1.0.0-alpha.1", "date": "2026-12-27", "summary": "a home screen for PhenoDIA, PhenoFIG and the new PhenoREF, and results that pass from one to the next."}
+  }
 }
