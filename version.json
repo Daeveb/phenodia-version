@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.3.0", "date": "2026-12-27", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.1.0. Instrument QC gives a card only for a change that matters, and a click on a card shows what went wrong."},
+  "release": {"version": "2.3.1", "date": "2026-12-27", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.1.1. A protein group of several genes now shows all of them, not the first beside another protein's accession. Results do not change."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.1.0", "date": "2026-12-27", "summary": "ProteinMAP draws your peptides on the protein. Instrument QC gives a card only for a change that matters, and a click on a card shows what went wrong."},
+  "release": {"version": "1.1.1", "date": "2026-12-27", "summary": "fixes wrong gene names. A protein group of several genes could show one of its genes beside another protein's accession, for example A2M beside PZP. Only names were wrong: no fold change, P value or hit changes."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
