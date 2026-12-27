@@ -1,7 +1,8 @@
 {
-  "release": {"version": "2.1.1", "date": "2026-12-27", "summary": "an analysis can be saved in a folder with a % in its name, and the note on a heatmap cell is where you point."},
+  "release": {"version": "2.2.0", "date": "2026-12-27", "summary": "PhenoDIA is now part of PhenoCORE 1.0.0. Download PhenoCORE to get it, with PhenoFIG for figures, PhenoREF for instrument QC and PhenoPEP for peptides."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
+  "release": {"version": "1.0.0", "date": "2026-12-27", "summary": "the first full release. One download with a home screen for PhenoDIA, PhenoFIG, PhenoREF and PhenoPEP, and results that pass from one to the next."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
