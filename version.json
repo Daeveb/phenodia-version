@@ -2,7 +2,7 @@
   "release": {"version": "2.5.0", "date": "2026-12-28", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.3.0. Samples run 1, 2 ... 10, a FASTA from another project is never used by itself, and Blind categorisation gives its answer first."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.3.0", "date": "2026-12-28", "summary": "samples run 1, 2 ... 10 in every plot and table, a FASTA from another project is never used by itself, and Blind categorisation says first whether your groups outweigh everything else."},
+  "release": {"version": "1.3.1", "date": "2026-12-28", "summary": "PhenoFIG draws its figures again when it opens straight onto a results folder, as from \"Make figures in PhenoFIG\"."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
