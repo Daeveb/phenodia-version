@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.7.0", "date": "2026-12-29", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.5.0. An optional question on the Data step, whether the samples were brought to equal amounts, now informs the advice on recentring. The Overview has a new layout and shows how much of a protein was seen."},
+  "release": {"version": "2.8.0", "date": "2026-12-29", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.6.0. Tools > Compare analyses puts two finished results folders side by side, and PhenoDIA tells whether DIA-NN normalised your amounts and can use the un-normalised ones."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.5.0", "date": "2026-12-29", "summary": "a new Overview layout with \"Coverage, best enzyme\" for a protein, an optional question on whether samples were brought to equal amounts, and \"Which module do I need?\" in Help."},
+  "release": {"version": "1.6.0", "date": "2026-12-29", "summary": "compare two finished analyses side by side, use DIA-NN's un-normalised amounts when samples were not equalised, and fixes for the start-up screen, an empty home and the blue waiting wheels."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
