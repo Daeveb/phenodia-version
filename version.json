@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.6.0", "date": "2026-12-29", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.4.0. A search run with --ids-to-names now shows gene names, taken from its FASTA, also in results you already have. The Search settings step says when a contaminant FASTA is tagged correctly, instead of asking you to check it."},
+  "release": {"version": "2.7.0", "date": "2026-12-29", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.5.0. An optional question on the Data step, whether the samples were brought to equal amounts, now informs the advice on recentring. The Overview has a new layout and shows how much of a protein was seen."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.4.0", "date": "2026-12-29", "summary": "gene names for searches run with --ids-to-names, a fix for a run that stopped with a \"subscript\" error, a TREAT volcano in PhenoFIG, and a bar that says when a module will be ready."},
+  "release": {"version": "1.5.0", "date": "2026-12-29", "summary": "a new Overview layout with \"Coverage, best enzyme\" for a protein, an optional question on whether samples were brought to equal amounts, and \"Which module do I need?\" in Help."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
