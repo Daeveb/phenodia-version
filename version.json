@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.5.0", "date": "2026-12-28", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.3.0. Samples run 1, 2 ... 10, a FASTA from another project is never used by itself, and Blind categorisation gives its answer first."},
+  "release": {"version": "2.6.0", "date": "2026-12-29", "summary": "PhenoDIA is inside PhenoCORE, so download PhenoCORE 1.4.0. A search run with --ids-to-names now shows gene names, taken from its FASTA, also in results you already have. The Search settings step says when a contaminant FASTA is tagged correctly, instead of asking you to check it."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.3.1", "date": "2026-12-28", "summary": "PhenoFIG draws its figures again when it opens straight onto a results folder, as from \"Make figures in PhenoFIG\"."},
+  "release": {"version": "1.4.0", "date": "2026-12-29", "summary": "gene names for searches run with --ids-to-names, a fix for a run that stopped with a \"subscript\" error, a TREAT volcano in PhenoFIG, and a bar that says when a module will be ready."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
