@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.9.0", "date": "2026-12-29", "summary": "download PhenoCORE 1.7.0: two results were wrong up to 1.6.0. Re-run some --no-norm analyses, and redo Power planner plans from TREAT runs. New results table filters."},
+  "release": {"version": "2.10.0", "date": "2026-12-30", "summary": "download PhenoCORE 1.8.0: test runs are kept apart from your results, groups are suggested from the run names, one button makes a zip for a collaborator, and R 4.6 is now needed."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.7.0", "date": "2026-12-29", "summary": "two results were wrong up to 1.6.0 (some --no-norm analyses, and Power planner plans from TREAT runs), so redo those. Also: results table filters and number order in every table."},
+  "release": {"version": "1.8.0", "date": "2026-12-30", "summary": "test runs are kept apart from your results, PhenoDIA suggests groups from the run names and makes a zip for a collaborator, and R 4.6 is now needed."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
