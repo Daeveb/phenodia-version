@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.10.0", "date": "2026-12-30", "summary": "download PhenoCORE 1.8.0: test runs are kept apart from your results, groups are suggested from the run names, one button makes a zip for a collaborator, and R 4.6 is now needed."},
+  "release": {"version": "2.11.0", "date": "2026-12-30", "summary": "download PhenoCORE 1.9.0: possible sample swaps are pointed out, leave out several samples at once, heatmap samples cluster better or go in your own order, and fixes from checks on a Mac."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.8.0", "date": "2026-12-30", "summary": "test runs are kept apart from your results, PhenoDIA suggests groups from the run names and makes a zip for a collaborator, and R 4.6 is now needed."},
+  "release": {"version": "1.9.0", "date": "2026-12-30", "summary": "possible sample swaps are pointed out, several samples can be left out at once, heatmap samples cluster better or go in your own order, and fixes from checks on a Mac."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
