@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.14.0", "date": "2026-12-31", "summary": "download PhenoCORE 1.12.0: PhenoTERM for what your changed proteins have in common, your own brand from a picture, 3D structures that load, and PEAKS libraries read correctly."},
+  "release": {"version": "2.15.0", "date": "2026-12-31", "summary": "download PhenoCORE 1.13.0: DDA and DIA of the same samples on one protein map, PEAKS DDA tables that import correctly, DIA-NN settings files from questions, and sample forms and run orders."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.12.0", "date": "2026-12-31", "summary": "a new module, PhenoTERM, for what your changed proteins have in common, your own brand made from a picture, and 3D structures that load."},
+  "release": {"version": "1.13.0", "date": "2026-12-31", "summary": "DIA-NN settings files from questions (PhenoSET), sample forms, receipts and run orders (PhenoSAMPLE), DDA and DIA on one protein map, and a page of all licences."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
