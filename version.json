@@ -1,8 +1,8 @@
 {
-  "release": {"version": "2.16.0", "date": "2027-01-01", "summary": "download PhenoCORE 1.14.0: reports with the figures you choose and how the samples were measured, a check for low loads, and many fixes to PhenoSET and PhenoSAMPLE."},
+  "release": {"version": "2.17.0", "date": "2027-01-01", "summary": "download PhenoCORE 1.15.0: corrected DIA-NN settings from the log of a search, a list of PTM sites, the status of your batch in PhenoSAMPLE, and text that is easier to read."},
   "beta": {"version": "2.1.0-beta.5", "date": "2026-12-27", "summary": "a retention time drift check for every sample, heatmaps with fold change bars and square cells, a figure for two comparisons, and several figures on one page."},
   "phenocore": {
-  "release": {"version": "1.14.0", "date": "2027-01-01", "summary": "PhenoSAMPLE and PhenoSET put right after their first use on Windows, modules you do not need can be hidden, reports with the figures you choose, and a check for low loads."},
+  "release": {"version": "1.15.0", "date": "2027-01-01", "summary": "PhenoSAMPLE follows your batch as it runs (chromatograms, file sizes, wrong vial check, tray map), PhenoSET starts from an earlier search, and PhenoPROT lists every PTM site."},
   "beta": {"version": "1.0.0-alpha.3", "date": "2026-12-27", "summary": "PhenoPEP is new, a module for peptides with the peptide mass calculator, background ions and the protease chooser."}
   }
 }
